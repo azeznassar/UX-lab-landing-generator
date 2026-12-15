@@ -2,7 +2,7 @@
 
 A toolkit for UX and web design, featuring a landing page generator for design inspiration. Generate ideas then customise by changing the colour palette, layout, fonts, gradient, grain, icons and shadows. Each of those also has its own tab for going deeper.
 
-No build step and no dependencies. Open `index.html` in a browser.
+https://azeznassar.github.io/UX-lab-landing-generator/
 
 ![Landing page builder](screenshots/landing.jpg)
 
